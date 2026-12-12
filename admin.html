@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Administration | Cabinet Vétérinaire Batna</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css"></head>
+<body class="admin-body">
+<header class="admin-header"><a class="brand" href="index.html"><span class="brand-mark">✚</span><span><b>Cabinet Vétérinaire</b><small>ADMINISTRATION</small></span></a><a class="text-link" href="index.html">← Retour au site</a></header>
+<main class="admin-main">
+<section id="loginPanel" class="admin-login"><span class="eyebrow">ESPACE SÉCURISÉ</span><h1>Administration</h1><p>Connectez-vous pour consulter et gérer les demandes de rendez-vous.</p><form id="loginForm"><label>Adresse e-mail<input type="email" id="email" required autocomplete="username"></label><label>Mot de passe<input type="password" id="password" required autocomplete="current-password"></label><button class="btn primary full" type="submit">Se connecter</button><p id="loginMessage" class="form-message" role="status"></p></form></section>
+<section id="dashboard" hidden>
+<div class="dashboard-heading"><div><span class="eyebrow">GESTION DU CABINET</span><h1>Demandes de rendez-vous</h1><p>Consultez les demandes et mettez à jour leur statut.</p></div><button id="logoutBtn" class="btn secondary">Déconnexion</button></div>
+<div class="dashboard-stats"><div><b id="totalCount">0</b><span>Total</span></div><div><b id="pendingCount">0</b><span>En attente</span></div><div><b id="acceptedCount">0</b><span>Acceptées</span></div><div><b id="rejectedCount">0</b><span>Refusées</span></div></div>
+<div class="toolbar"><h2>Liste des demandes</h2><button id="refreshBtn" class="btn secondary">↻ Actualiser</button></div>
+<div id="appointments" class="appointments"><p>Chargement…</p></div><p id="dashboardMessage" class="form-message" role="status"></p>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="admin.js"></script>
+</body></html>
